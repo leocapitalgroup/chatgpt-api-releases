@@ -33,6 +33,17 @@ Muốn kiểm tệp tải về: so mã `sha256` hiện cạnh tệp ở trang re
 Get-FileHash "$env:USERPROFILE\Downloads\<tên tệp>.exe"
 ```
 
+## Hướng dẫn
+
+| Tài liệu | Nội dung |
+|---|---|
+| [Cài và dùng app](docs/CAI_DAT_APP.md) | Thiết lập lần đầu, dùng hằng ngày, xử lý lỗi |
+| [Cài và dùng dịch vụ](docs/CAI_DAT_DICH_VU.md) | Như trên, thêm khôi phục từ bản sao lưu và chuyển sang máy khác |
+| [Cấu hình mạng](docs/CAU_HINH_MANG.md) | Cho backend trong mạng nội bộ, qua VPN hoặc tên miền gọi vào |
+| [Tích hợp backend](docs/TICH_HOP_BACKEND.md) | Cho lập trình viên: cách gọi API, mã lỗi, mã mẫu |
+
+Hướng dẫn viết theo bản mới nhất. Bản cũ hơn có thể thiếu vài nút hoặc tính năng.
+
 ## Cập nhật
 
 Phần mềm tự kiểm bản mới mỗi 6 giờ và báo khi có. Bấm nút cập nhật trong phần mềm, hoặc tải bộ cài mới và chạy đè lên. **Không gỡ bản cũ**: tài khoản, token và lịch sử giữ nguyên. Không chạy bộ cài cũ đè lên bản mới.
